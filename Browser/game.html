@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Jackpot • Three-reel arcade</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#100d31;color:white;display:grid;place-items:center;height:100dvh;font:bold 18px 'Trebuchet MS',sans-serif;overflow:hidden}
+main{width:1120px;height:660px;position:absolute;overflow:hidden;transform-origin:center;background:radial-gradient(ellipse at 30% 80%,#32236b,transparent 68%)}
+canvas{position:absolute;image-rendering:pixelated;left:-80px;top:36px}
+aside{position:absolute;left:732px;top:39px;width:340px;height:486px;background:#201b4a;border:2px solid #494275;padding:18px 16px;border-radius:18px;box-shadow:0 9px #090723}
+header,footer,.row{display:flex;align-items:center;justify-content:space-between}
+header{padding:0 10px 14px;color:#bcb9fc;letter-spacing:2px;border-bottom:2px solid #494275;height:61px}
+strong{color:#ffd05b;font-size:38px}
+h1{text-align:center;font-size:18px;letter-spacing:2px;margin:19px 0}
+.row{height:56px;background:#100d31;margin:6px 0;border-radius:9px;color:#ffd05b;font-size:25px;padding:0 16px}
+.row.win{background:#25675e;outline:2px solid #8dfcd3}
+img{height:40px;margin-right:8px;image-rendering:pixelated}
+p{text-align:center;color:#bcb9fc;font-size:16px;margin:18px 0}
+button{cursor:pointer;color:white;font:inherit;border:0;border-radius:9px}
+button:enabled:hover{filter:brightness(1.12)}
+button:disabled{cursor:default}
+footer{font-size:16px;padding:0 5px}
+#sound{background:#403774;width:126px;height:36px}
+#spin{position:absolute;left:732px;top:544px;background:#ffd05b;box-shadow:0 7px #bc5a28,inset 0 4px #ffe795;color:#100d31;width:340px;height:78px;font-weight:900;font-size:30px;letter-spacing:3px;border-radius:15px}
+#spin:active,#spin:disabled{transform:translateY(5px);box-shadow:0 2px #bc5a28}
+#spin:disabled{background:#cdad69}
+#lever{position:absolute;left:585px;top:320px;width:108px;height:300px;background:transparent}
+output{position:absolute;top:532px;left:143px;width:380px;line-height:44px;color:#ffd05b;background:#100d31;text-align:center;font: bold 22px/44px monospace;letter-spacing:2px}
+output:before,output:after{position:absolute;content:"";top:-153px;border:9px solid transparent}
+output:before{left:-17px;border-left:14px solid #ffb62f}
+output:after{right:-17px;border-right:14px solid #ffb62f}
+</style>
+<main>
+<canvas width="816" height="624" aria-label="Slot machine"></canvas>
+<button id="lever" aria-label="Pull lever"></button>
+<output aria-live="polite">MATCH THREE TO WIN</output>
+<aside>
+<header>CREDITS <strong>40</strong></header>
+<h1>THREE OF A KIND</h1>
+<section></section>
+<p>777 ALSO AWARDS 2 FREE SPINS</p>
+<footer><span>1 CREDIT / SPIN</span><button id="sound">SOUND ON</button></footer>
+</aside>
+<button id="spin" disabled>SPIN</button>
+</main>
+<script>
+const art = /*ART*/;
+/*GAME*/
+</script>
+</html>
