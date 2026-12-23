@@ -1,0 +1,17 @@
+/Library/
+/Temp/
+/Logs/
+/UserSettings/
+/obj/
+/.vs/
+/.idea/
+/Slot Machine/
+/Slot Machine.zip
+/frame.png
+/*.exe
+/*.dll
+/*.csproj
+/*.sln
+/.work/
+*.log
+.DS_Store
